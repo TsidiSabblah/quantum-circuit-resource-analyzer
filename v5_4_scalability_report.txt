@@ -1,0 +1,108 @@
+QUANTUM CIRCUIT SCALABILITY ANALYSIS
+============================================================
+Analyzer Version: 5.4
+Generated: 2026-12-31 17:38:42.424474
+
+CIRCUIT RESULTS
+------------------------------------------------------------
+
+Circuit: GHZ Chain
+Qubit count: 4
+Width: 4
+Depth: 4
+Gate composition: {'H': 1, 'CX': 3}
+Single-qubit gates: 1 (25.00%)
+Two-qubit gates: 3 (75.00%)
+Other gates: 0 (0.00%)
+Total gates: 4
+---------------------------------------------
+Circuit: Bell Pairs
+Qubit count: 4
+Width: 4
+Depth: 2
+Gate composition: {'H': 2, 'CX': 2}
+Single-qubit gates: 2 (50.00%)
+Two-qubit gates: 2 (50.00%)
+Other gates: 0 (0.00%)
+Total gates: 4
+---------------------------------------------
+Circuit: Superposition
+Qubit count: 4
+Width: 4
+Depth: 1
+Gate composition: {'H': 4}
+Single-qubit gates: 4 (100.00%)
+Two-qubit gates: 0 (0.00%)
+Other gates: 0 (0.00%)
+Total gates: 4
+---------------------------------------------
+Circuit: GHZ Chain
+Qubit count: 8
+Width: 8
+Depth: 8
+Gate composition: {'H': 1, 'CX': 7}
+Single-qubit gates: 1 (12.50%)
+Two-qubit gates: 7 (87.50%)
+Other gates: 0 (0.00%)
+Total gates: 8
+---------------------------------------------
+Circuit: Bell Pairs
+Qubit count: 8
+Width: 8
+Depth: 2
+Gate composition: {'H': 4, 'CX': 4}
+Single-qubit gates: 4 (50.00%)
+Two-qubit gates: 4 (50.00%)
+Other gates: 0 (0.00%)
+Total gates: 8
+---------------------------------------------
+Circuit: Superposition
+Qubit count: 8
+Width: 8
+Depth: 1
+Gate composition: {'H': 8}
+Single-qubit gates: 8 (100.00%)
+Two-qubit gates: 0 (0.00%)
+Other gates: 0 (0.00%)
+Total gates: 8
+---------------------------------------------
+Circuit: GHZ Chain
+Qubit count: 12
+Width: 12
+Depth: 12
+Gate composition: {'H': 1, 'CX': 11}
+Single-qubit gates: 1 (8.33%)
+Two-qubit gates: 11 (91.67%)
+Other gates: 0 (0.00%)
+Total gates: 12
+---------------------------------------------
+Circuit: Bell Pairs
+Qubit count: 12
+Width: 12
+Depth: 2
+Gate composition: {'H': 6, 'CX': 6}
+Single-qubit gates: 6 (50.00%)
+Two-qubit gates: 6 (50.00%)
+Other gates: 0 (0.00%)
+Total gates: 12
+---------------------------------------------
+Circuit: Superposition
+Qubit count: 12
+Width: 12
+Depth: 1
+Gate composition: {'H': 12}
+Single-qubit gates: 12 (100.00%)
+Two-qubit gates: 0 (0.00%)
+Other gates: 0 (0.00%)
+Total gates: 12
+---------------------------------------------
+
+TECHNICAL LIMITATIONS
+---------------------------------------------
+This experiment compares three circuit architectures at 4, 8 and 12 qubits.
+
+The circuits prepare different quantum states. This is an architectural scalability comparison, not an equivalent-circuit optimisation test.
+
+Gate classification is based on recognized gate-name lists. Unrecognized gates are classified as other.
+
+The metrics describe synthesized logical circuits. They do not directly measure physical execution time, hardware noise or error rates.
