@@ -59,6 +59,41 @@ Technical Limitations
 - They do not directly measure physical execution time, hardware noise or error rates.
 - The experiment covers circuit sizes of 4, 8 and 12 qubits.
 
+Reproducibility and Setup
+
+Requirements
+
+- Python
+- A Classiq account and access to the Classiq platform
+- Internet connection for Classiq synthesis
+- The Python dependencies listed in "requirements.txt"
+
+Installation
+
+Clone the repository:
+
+git clone https://github.com/TsidiSabblah/quantum-circuit-resource-analyzer.git
+cd quantum-circuit-resource-analyzer
+
+Install the dependencies:
+
+pip install -r requirements.txt
+
+Execution
+
+Run the analyzer:
+
+python classiq_resource_analyzer_v5_4.py
+
+The program synthesizes the registered quantum circuits, extracts resource metrics and generates the analysis outputs.
+
+Tested Environment
+
+- Classiq SDK: 1.42.1
+- Matplotlib: 3.11.2
+
+Note: Running the synthesis requires appropriate Classiq platform access and authentication.
+
 Technologies
 
 - Python
